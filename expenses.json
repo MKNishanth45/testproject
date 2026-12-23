@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 30.0,
+        "category": "cloths",
+        "description": "zudio"
+    },
+    {
+        "amount": 570.0,
+        "category": "snacks",
+        "description": "Mcdonalds"
+    }
+]
